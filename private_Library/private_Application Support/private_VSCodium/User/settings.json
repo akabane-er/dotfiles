@@ -1,0 +1,243 @@
+{
+  "editor.suggestSelection": "first",
+  "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
+  "java.configuration.checkProjectSettingsExclusions": false,
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.ipynb": "jupyter.notebook.ipynb",
+    "*.bat": "default"
+  },
+  "editor.fontFamily": "Fira Code",
+  "editor.fontSize": 14,
+  "editor.fontLigatures": true,
+  "workbench.editor.limit.value": 1,
+  "php.suggest.basic": false,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "explorer.confirmDelete": false,
+  "php-cs-fixer.executablePath": "${extensionPath}/php-cs-fixer.phar",
+  "[php]": {
+    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+  },
+  "php-cs-fixer.lastDownload": 1630246549500,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "bracket-pair-colorizer-2.depreciation-notice": false,
+  "terminal.integrated.allowChords": false,
+  "liveServer.settings.donotVerifyTags": true,
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.inlineSuggest.enabled": true,
+  "editor.tabSize": 2,
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": true,
+    "scminput": false,
+    "yaml": true,
+    "javascript": true
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "discord.removeLowerDetails": true,
+  "discord.removeRemoteRepository": true,
+  "sqltools.connections": [
+    {
+      "mysqlOptions": {
+        "authProtocol": "default"
+      },
+      "previewLimit": 50,
+      "askForPassword": true,
+      "server": "localhost",
+      "port": 3306,
+      "driver": "MySQL",
+      "socketPath": "C:\\ProgramData\\MySQL\\MySQL Server 8.0\\my.ini",
+      "database": "altashop",
+      "username": "root",
+      "name": "db"
+    }
+  ],
+  "python.defaultInterpreterPath": "py",
+  // "background.enabled": true,
+  "background.fullscreen": {
+    "images": [
+      "https://api.storage.solomon.id/images/my-walpaper/1717486810248-genshinimpact_arlecchino_wallpaper.jpg"
+    ], // url of your image
+    "opacity": 0.9, // 0.85 ~ 0.95 recommended
+    "size": "cover" // also css, `cover` to self-adaption (recommended)，or `contain`、`200px 200px`
+  },
+  "redhat.telemetry.enabled": false,
+  "[python]": {
+    "editor.formatOnType": true
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "tabnine.experimentalAutoImports": true,
+  "tailwindCSS.experimental.classRegex": [],
+  "background.customImages": [
+    "https://api.storage.solomon.id/images/my-walpaper/1717486810248-genshinimpact_arlecchino_wallpaper.jpg"
+  ],
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.cursorBlinking": "phase",
+  "workbench.layoutControl.enabled": false,
+  "vsicons.presets.tsOfficial": true,
+  "explorer.compactFolders": false,
+  "[svelte]": {
+    "editor.defaultFormatter": "svelte.svelte-vscode"
+  },
+  "svelte.enable-ts-plugin": true,
+  "editor.defaultFormatter": "vscode.html-language-features",
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "security.workspace.trust.untrustedFiles": "open",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "[prisma]": {
+    "editor.defaultFormatter": "Prisma.prisma"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "gitlens.graph.minimap.additionalTypes": [
+    "localBranches",
+    "stashes",
+    "remoteBranches"
+  ],
+  "prisma.showPrismaDataPlatformNotification": false,
+  "editor.largeFileOptimizations": false,
+  "github.copilot.editor.enableAutoCompletions": true,
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "gitlens.graph.layout": "editor",
+  "github.copilot.advanced": {
+    "authPermissions": "minimal"
+  },
+  "cSpell.userWords": [
+    "auths",
+    "BROMEN",
+    "CICD",
+    "deepseek",
+    "dsphere",
+    "dtos",
+    "Geospatial",
+    "isready",
+    "JWTDAO",
+    "luxuby",
+    "maxlength",
+    "ollama",
+    "qris",
+    "rabbitmq"
+  ],
+  "cSpell.language": "en,id-ID",
+  "excalidraw.theme": "dark",
+  "githubPullRequests.pullBranch": "never",
+  "background.enabled": false,
+  "window.customTitleBarVisibility": "auto",
+  "window.enableMenuBarMnemonics": false,
+  "window.customMenuBarAltFocus": false,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+    "source.addMissingImports": "explicit"
+  },
+  "vsicons.dontShowNewVersionMessage": true,
+  "kilo-code.allowedCommands": [
+    "git log",
+    "git diff",
+    "git show",
+    "nest g module modules/auth",
+    "nest",
+    "nest g",
+    "nest g module",
+    "npm test",
+    "npm install",
+    "tsc"
+  ],
+  "sync-env.envDestination": [".env.example"],
+  "kilo-code.deniedCommands": [],
+  "remote.defaultExtensionsIfInstalledLocally": [
+    "GitHub.copilot",
+    "GitHub.copilot-chat",
+    "GitHub.vscode-pull-request-github"
+  ],
+  "remote.portsAttributes": {
+    "3001": {
+      "protocol": "https"
+    }
+  },
+  "githubLocalActions.dockerDesktopPath": "C:/Program Files/Docker/Docker/Docker Desktop.exe",
+  "swark.languageModel": "claude-3.5-sonnet",
+  "files.eol": "\n",
+  "mdb.mcp.server": "prompt",
+  "[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "remote.SSH.remotePlatform": {
+    "zeabur-ts": "linux"
+  },
+  "chatgpt.runCodexInWindowsSubsystemForLinux": true,
+  "explorer.confirmDragAndDrop": false,
+  "docker.extension.enableComposeLanguageServer": false,
+  "git.confirmSync": false,
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "[sql]": {
+    "editor.defaultFormatter": "inferrinizzard.prettier-sql-vscode"
+  },
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1
+  },
+  "workbench.colorTheme": "Tokyo Night Storm",
+  "workbench.colorCustomizations": {},
+  "claudeCode.preferredLocation": "panel",
+  "chat.viewSessions.orientation": "stacked",
+  "mssql.connectionGroups": [
+    {
+      "name": "ROOT",
+      "id": "ROOT"
+    }
+  ],
+  "http.systemCertificatesNode": true,
+  "yaml.disableSchemaDetection": [
+    "**/.github/workflows/*.yml",
+    "**/.github/workflows/*.yaml",
+    "**/.gitea/workflows/*.yml",
+    "**/.gitea/workflows/*.yaml",
+    "**/.forgejo/workflows/*.yml",
+    "**/.forgejo/workflows/*.yaml"
+  ],
+  "explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.js",
+    "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+    "*.jsx": "${capture}.js",
+    "*.tsx": "${capture}.ts",
+    "tsconfig.json": "tsconfig.*.json",
+    "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+    "*.sqlite": "${capture}.${extname}-*",
+    "*.db": "${capture}.${extname}-*",
+    "*.sqlite3": "${capture}.${extname}-*",
+    "*.db3": "${capture}.${extname}-*",
+    "*.sdb": "${capture}.${extname}-*",
+    "*.s3db": "${capture}.${extname}-*"
+  }
+}
