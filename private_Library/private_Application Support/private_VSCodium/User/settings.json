@@ -45,33 +45,7 @@
   "[javascriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
-  "discord.removeLowerDetails": true,
-  "discord.removeRemoteRepository": true,
-  "sqltools.connections": [
-    {
-      "mysqlOptions": {
-        "authProtocol": "default"
-      },
-      "previewLimit": 50,
-      "askForPassword": true,
-      "server": "localhost",
-      "port": 3306,
-      "driver": "MySQL",
-      "socketPath": "C:\\ProgramData\\MySQL\\MySQL Server 8.0\\my.ini",
-      "database": "altashop",
-      "username": "root",
-      "name": "db"
-    }
-  ],
   "python.defaultInterpreterPath": "py",
-  // "background.enabled": true,
-  "background.fullscreen": {
-    "images": [
-      "https://api.storage.solomon.id/images/my-walpaper/1717486810248-genshinimpact_arlecchino_wallpaper.jpg"
-    ], // url of your image
-    "opacity": 0.9, // 0.85 ~ 0.95 recommended
-    "size": "cover" // also css, `cover` to self-adaption (recommended)，or `contain`、`200px 200px`
-  },
   "redhat.telemetry.enabled": false,
   "[python]": {
     "editor.formatOnType": true
@@ -81,9 +55,6 @@
   },
   "tabnine.experimentalAutoImports": true,
   "tailwindCSS.experimental.classRegex": [],
-  "background.customImages": [
-    "https://api.storage.solomon.id/images/my-walpaper/1717486810248-genshinimpact_arlecchino_wallpaper.jpg"
-  ],
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
@@ -192,9 +163,6 @@
   },
   "[github-actions-workflow]": {
     "editor.defaultFormatter": "redhat.vscode-yaml"
-  },
-  "remote.SSH.remotePlatform": {
-    "zeabur-ts": "linux"
   },
   "chatgpt.runCodexInWindowsSubsystemForLinux": true,
   "explorer.confirmDragAndDrop": false,
