@@ -19,7 +19,7 @@
   "explorer.confirmDelete": false,
   "php-cs-fixer.executablePath": "${extensionPath}/php-cs-fixer.phar",
   "[php]": {
-    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+    "editor.defaultFormatter": "DEVSENSE.phptools-vscode"
   },
   "php-cs-fixer.lastDownload": 1630246549500,
   "javascript.updateImportsOnFileMove.enabled": "always",
@@ -175,7 +175,6 @@
   "extensions.experimental.affinity": {
     "asvetliakov.vscode-neovim": 1
   },
-  "workbench.colorTheme": "Tokyo Night Storm",
   "workbench.colorCustomizations": {},
   "claudeCode.preferredLocation": "panel",
   "chat.viewSessions.orientation": "stacked",
@@ -207,5 +206,11 @@
     "*.db3": "${capture}.${extname}-*",
     "*.sdb": "${capture}.${extname}-*",
     "*.s3db": "${capture}.${extname}-*"
-  }
+  },
+  "remote.autoForwardPortsSource": "hybrid",
+  "zig.zls.enabled": "on",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "claudeCode.hideOnboarding": true,
+  "workbench.colorTheme": "Tokyo Night Dark Enhanced",
+  "terminal.integrated.initialHint": false
 }

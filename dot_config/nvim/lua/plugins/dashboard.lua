@@ -1,0 +1,18 @@
+return {
+  "folke/snacks.nvim",
+  opts = {
+    dashboard = {
+      sections = {
+        { section = "header" },
+      },
+      preset = {
+        header = [[
+╔═╗╦╔═╔═╗╔╗ ╔═╗╔╗╔╔═╗
+╠═╣╠╩╗╠═╣╠╩╗╠═╣║║║║╣ 
+╩ ╩╩ ╩╩ ╩╚═╝╩ ╩╝╚╝╚═╝
+                     
+     ア カ バ ネ     ]],
+      },
+    },
+  },
+}
